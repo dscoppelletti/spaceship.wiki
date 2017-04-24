@@ -1,7 +1,7 @@
 
 | Component | Publisher | License |
 | :-------- | :-------- | :------ |
-| [Android Logger](http://noveogroup.github.io/android-logger) | [Noveo Group]([http://noveogroup.com)| [MIT License](http://opensource.org/licenses/MIT) |
+| [Android Logger](http://noveogroup.github.io/android-logger) | [Noveo Group](http://noveogroup.com)| [MIT License](http://opensource.org/licenses/MIT) |
 | [Android SDK](http://developer.android.com) | [Android Open Source Project](http://source.android.com) | [Apache License, Version 2.0](http://www.apache.org/licenses) |
 | [Apache Commons IO](http://commons.apache.org/proper/commons-io) | [The Apache Software Foundation](http://www.apache.org) | Apache License, Version 2.0 |
 | [Apache Commons Lang](http://commons.apache.org/proper/commons-lang) | The Apache Software Foundation | Apache License, Version 2.0 |
