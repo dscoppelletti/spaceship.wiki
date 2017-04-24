@@ -8,6 +8,7 @@
 | [EventBus](http://greenrobot.org/eventbus) | Markus Junginger, [greenrobot](http://greenrobot.org) | Apache License, Version 2.0 |
 | [Gradle](http://gradle.org) | [Gradle, Inc.](http://gradle.com) | Apache License, Version 2.0 |
 | [JDK](http://www.oracle.com/technetwork/java/javase) | [OTN](http://www.oracle.com/technetwork) | [Custom License](http://www.oracle.com/technetwork/java/javase/terms/license) |
+| [Material design icons](http://github.com/google/material-design-icons) | [Google, Inc.](http://www.google.com) | Apache License, Version 2.0 |
 | [Project Lombok](http://projectlombok.org) | The Project Lombok Authors | MIT License |
 | [RxAndroid](http://github.com/ReactiveX/RxAndroid) | [The RxAndroid authors](http://reactivex.io) | Apache License, Version 2.0 |
 | [RxJava](http://github.com/ReactiveX/RxJava) | [RxJava Contributors](http://reactivex.io) | Apache License, Version 2.0 |
