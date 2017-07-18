@@ -1,4 +1,6 @@
 
+Amazon&trade;, Amazon Web Services&trade;, AWS&trade; and other related names
+and logos are trademarks of Amazon.com, Inc. and/or its affiliates.  
 Android&trade; and other related names and logos are trademarks of Google,
 Inc.  
 Apache&trade;, Commons&trade; and other related names and logos are registered

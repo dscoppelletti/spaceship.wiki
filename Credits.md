@@ -1,10 +1,12 @@
 
 | Component | Publisher | License |
 | :-------- | :-------- | :------ |
+| [Amazon Cognito Identity Provider](http://github.com/aws/aws-sdk-android/aws-sdk-cognitoidentityprovider) | [Amazon Web Services](http://aws.amazon.com) | [Amazon Software License](http://http://aws.amazon.com/asl) |
 | [Android Logger](http://noveogroup.github.io/android-logger) | [Noveo Group](http://noveogroup.com)| [MIT License](http://opensource.org/licenses/MIT) |
 | [Android SDK](http://developer.android.com) | [Android Open Source Project](http://source.android.com) | [Apache License, Version 2.0](http://www.apache.org/licenses) |
 | [Apache Commons IO](http://commons.apache.org/proper/commons-io) | [The Apache Software Foundation](http://www.apache.org) | Apache License, Version 2.0 |
 | [Apache Commons Lang](http://commons.apache.org/proper/commons-lang) | The Apache Software Foundation | Apache License, Version 2.0 |
+| [AWS Mobile SDK for Android](http://github.com/aws/aws-sdk-android) | Amazon Web Services | Apache License, Version 2.0 |
 | [EventBus](http://greenrobot.org/eventbus) | Markus Junginger, [greenrobot](http://greenrobot.org) | Apache License, Version 2.0 |
 | [gson](http://github.com/google/gson) | [Google, Inc.](http://www.google.com) | Apache License, Version 2.0 |
 | [Gradle](http://gradle.org) | [Gradle, Inc.](http://gradle.com) | Apache License, Version 2.0 |
