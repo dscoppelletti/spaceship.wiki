@@ -24,11 +24,11 @@ it needs.
 The `onResume` method of the activity should call the `subscribe` method of the
 coordinator object in order to set the `ObserverFactory` interface. +
 If an observable source is already connected, a new observer immediately
-subscribes to the observable source, otherwhise the subscription is postponed
-to when an observable source will be connected. +
+subscribes to the observable source, otherwise the subscription is postponed to
+when an observable source will be connected. +
 Indeed, when the activity starts an observable source, if the `ObserverFactory`
 interface has been already set, a new observer immediately subscribes to the
-observable source, otherwhise the subscription is postponed to when the
+observable source, otherwise the subscription is postponed to when the
 `ObserverFactory` interface will be set.
 
 In short, if you call the `connect` method, the observable source immediately

@@ -4,7 +4,7 @@
 | http://github.com/aws/aws-sdk-android/aws-sdk-cognitoidentityprovider[Amazon
 Cognito Identity Provider]
 | http://aws.amazon.com[Amazon Web Services]
-| http://http://aws.amazon.com/asl[Amazon Software License]
+| http://aws.amazon.com/asl[Amazon Software License]
 
 | http://noveogroup.github.io/android-logger[Android Logger]
 | http://noveogroup.com[Noveo Group]
