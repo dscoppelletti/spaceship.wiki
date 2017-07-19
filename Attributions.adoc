@@ -1,0 +1,15 @@
+Amazon(TM), Amazon Web Services(TM), AWS(TM) and other related names and logos
+are trademarks of Amazon.com, Inc. and/or its affiliates. +
+Android(TM) and other related names and logos are trademarks of Google, Inc. +
+Apache(TM), Commons(TM) and other related names and logos are registered
+trademarks of The Apache Software Foundation. +
+Bluetooth(R) and other related names and logos are registered trademarks of
+Bluetooth SIG, Inc. +
+Google(R) is a registered trademark of Google, Inc. +
+Gradle(TM) is a trademark of Gradle, Inc. +
+Java(R) and other related names and logos are registered trademarks of Oracle
+Corp. and/or its affiliates. +
+Spring(R) and other related names and logos are trademarks or registered
+trademarks of Pivotal Software, Inc. +
+Other names and logos mentioned in this work may be trademarks of their
+respective owners. +

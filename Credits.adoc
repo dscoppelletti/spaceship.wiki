@@ -1,0 +1,87 @@
+|===
+|Component|Publisher|License
+
+| http://github.com/aws/aws-sdk-android/aws-sdk-cognitoidentityprovider[Amazon
+Cognito Identity Provider]
+| http://aws.amazon.com[Amazon Web Services]
+| http://http://aws.amazon.com/asl[Amazon Software License]
+
+| http://noveogroup.github.io/android-logger[Android Logger]
+| http://noveogroup.com[Noveo Group]
+| http://opensource.org/licenses/MIT[MIT License]
+
+| http://developer.android.com[Android SDK]
+| http://source.android.com[Android Open Source Project]
+| http://www.apache.org/licenses[Apache License, Version 2.0]
+
+| http://commons.apache.org/proper/commons-io[Apache Commons IO]
+| http://www.apache.org[The Apache Software Foundation]
+| Apache License, Version 2.0
+
+| http://commons.apache.org/proper/commons-lang[Apache Commons Lang]
+| The Apache Software Foundation
+| Apache License, Version 2.0
+
+| http://github.com/aws/aws-sdk-android[AWS Mobile SDK for Android]
+| Amazon Web Services
+| Apache License, Version 2.0
+
+| http://greenrobot.org/eventbus[EventBus]
+| Markus Junginger, http://greenrobot.org[greenrobot]
+| Apache License, Version 2.0
+
+| http://github.com/google/gson[gson]
+| http://www.google.com[Google, Inc.]
+| Apache License, Version 2.0
+
+| http://gradle.org[Gradle]
+| http://gradle.com[Gradle, Inc.]
+| Apache License, Version 2.0
+
+| http://www.oracle.com/technetwork/java/javase[JDK]
+| http://www.oracle.com/technetwork[OTN]
+| http://www.oracle.com/technetwork/java/javase/terms/license[Custom License]
+
+| http://www.json.org[JSON in Java]
+| http://www.crockford.com[Douglas Crockford]
+| MIT License
+
+| http://projectlombok.org[Lombok]
+| The Project Lombok Authors
+| MIT License
+
+| http://google.github.io/material-design-icons[Material design icons]
+| Google, Inc.
+| Apache License, Version 2.0
+
+| http://square.github.io/okhttp[OkHttp]
+| http://square.github.io[Square, Inc.]
+| Apache License, Version 2.0
+
+| http://www.guardsquare.com/en/proguard[ProGuard]
+| http://www.guardsquare.com[GuardSquare nv.]
+| http://www.gnu.org/licenses/old-licenses/gpl-2.0.html[GPL, Version 2.0]
+
+| http://square.github.io/retrofit[Retrofit]
+| Square, Inc.
+| Apache License, Version 2.0
+
+| http://github.com/ReactiveX/RxAndroid[RxAndroid]
+| http://reactivex.io[The RxAndroid authors]
+| Apache License, Version 2.0
+
+| http://github.com/ReactiveX/RxJava[RxJava]
+| http://reactivex.io[RxJava Contributors]
+| Apache License, Version 2.0
+
+| http://www.slf4j.org[SLF4J]
+| http://www.qos.ch[QOS.ch]
+| MIT License
+
+|===
+
+The Android robot image:http://developer.android.com/images/robot-tiny.png[] is
+reproduced or modified from work created and shared by Google and used according
+to terms described in the
+http://creativecommons.org/licenses/by/3.0[Creative Commons 3.0 Attribution
+License].
