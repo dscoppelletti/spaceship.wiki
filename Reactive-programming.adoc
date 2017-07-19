@@ -1,0 +1,52 @@
+Spaceship libraries makes use of http://github.com/ReactiveX/RxJava[RxJava] in
+order to apply http://reactivex.io[reactive programming] patterns.
+
+The `it.scoppelletti.spaceship.rx` package provides some components which help
+to coordinate an observable source with the lifecycle of the activity observing
+it. +
+For each kind of observable source the package implements an
+`ObservableCoordinator` class and defines an `ObserverFactory` interface.
+
+An activity calls the `connect` method of the coordinator object to start an
+observable source. +
+The activity may connect the observable source when you want (for example, when
+a button has been clicked). If the observable source loads data for the
+initialization of the activity, the observable source should be connected in the
+`onCreate` method. +
+A coordinator object can manage only one observable source at a time.
+
+Your observer should be unsubscribed when the activity is paused and then
+subscribed again when the activity is resumed; but when an observer is disposed
+it cannot be used anymore, thus the coordinator makes use of an
+`ObserverFactory` interface in order to create a new observer instance whenever
+it needs.
+
+The `onResume` method of the activity should call the `subscribe` method of the
+coordinator object in order to set the `ObserverFactory` interface. +
+If an observable source is already connected, a new observer immediately
+subscribes to the observable source, otherwhise the subscription is postponed
+to when an observable source will be connected. +
+Indeed, when the activity starts an observable source, if the `ObserverFactory`
+interface has been already set, a new observer immediately subscribes to the
+observable source, otherwhise the subscription is postponed to when the
+`ObserverFactory` interface will be set.
+
+In short, if you call the `connect` method, the observable source immediately
+starts, but the subscription is set only after you call both `connect` and
+`subscribe` methods in any order. You will not lost the emitted items because
+the coordinator make the observable source _hot_.
+
+The `connect` method returns a connection and the `subscribe` method returns a
+subscription: the activity should collect both of them in order to dispose them
+in the `onPause` method.
+
+The coordinator object does not stop the observable source if the activity is
+paused, even if no observer is anymore subscribed. Indeed the coordinator object
+does not need to restart the observable source when the activity is resumed: it
+simply subscribes a new observer. +
+You should tight the coordinator object to a fragment that is retained across
+activity re-creation (such as from a configuration change), so that the
+observable source can continue to run across activity re-creation, too. +
+The `onDestroy` method of the fragment should call the `onDestroy` method of the
+coordinator object in order to break the connection and so stop the observable
+source when the activity finishes.
