@@ -42,17 +42,29 @@ Cognito Identity Provider]
 | http://www.oracle.com/technetwork[OTN]
 | http://www.oracle.com/technetwork/java/javase/terms/license[Custom License]
 
+| http://hamcrest.org/JavaHamcrest[Java Hamcrest]
+| http://hamcrest.org[hamcrest.org]
+| http://opensource.org/licenses/BSD-3-Clause[The 3-Clause BSD License]
+
 | http://www.json.org[JSON in Java]
 | http://www.crockford.com[Douglas Crockford]
 | MIT License
 
-| http://projectlombok.org[Lombok]
+| http://junit.org[JUnit]
+| http://github.com/junit-team[The JUnit Team]
+| http://www.eclipse.org/legal/epl-v10.html[Eclipse Public License, Version 1.0]
+
+| http://projectlombok.org[Project Lombok]
 | The Project Lombok Authors
 | MIT License
 
 | http://google.github.io/material-design-icons[Material design icons]
 | Google, Inc.
 | Apache License, Version 2.0
+
+| http://site.mockito.org[Mockito]
+| http://site.mockito.org#who[Mockito contributors]
+| MIT License
 
 | http://square.github.io/okhttp[OkHttp]
 | http://square.github.io[Square, Inc.]
