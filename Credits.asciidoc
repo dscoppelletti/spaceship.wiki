@@ -1,7 +1,7 @@
 |===
 |Component|Publisher|License
 
-| http://github.com/aws/aws-sdk-android/aws-sdk-cognitoidentityprovider[Amazon
+| http://github.com/aws/aws-sdk-android/aws-android-sdk-cognitoidentityprovider[Amazon
 Cognito Identity Provider]
 | http://aws.amazon.com[Amazon Web Services]
 | http://aws.amazon.com/asl[Amazon Software License]
@@ -13,10 +13,6 @@ Cognito Identity Provider]
 | http://developer.android.com[Android SDK]
 | http://source.android.com[Android Open Source Project]
 | http://www.apache.org/licenses[Apache License, Version 2.0]
-
-| http://commons.apache.org/proper/commons-io[Apache Commons IO]
-| http://www.apache.org[The Apache Software Foundation]
-| Apache License, Version 2.0
 
 | http://commons.apache.org/proper/commons-lang[Apache Commons Lang]
 | The Apache Software Foundation
