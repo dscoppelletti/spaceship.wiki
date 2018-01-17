@@ -90,6 +90,10 @@ Cognito Identity Provider]
 | http://www.qos.ch[QOS.ch]
 | MIT License
 
+| http://dev.twitter.com/twitterkit/android/overview[Twitter Kit for Android]
+| http://www.twitter.com[Twitter, Inc.]
+| Apache License, Version 2.0
+
 |===
 
 The Android robot image:http://developer.android.com/images/robot-tiny.png[] is
