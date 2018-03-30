@@ -1,11 +1,6 @@
 |===
 |Component|Publisher|License
 
-| http://github.com/aws/aws-sdk-android/aws-android-sdk-cognitoidentityprovider[Amazon
-Cognito Identity Provider]
-| http://aws.amazon.com[Amazon Web Services]
-| http://aws.amazon.com/asl[Amazon Software License]
-
 | http://noveogroup.github.io/android-logger[Android Logger]
 | http://noveogroup.com[Noveo Group]
 | http://opensource.org/licenses/MIT[MIT License]
@@ -20,7 +15,7 @@ Cognito Identity Provider]
 
 | http://github.com/aws/aws-sdk-android[AWS Mobile SDK for Android]
 | Amazon Web Services
-| Apache License, Version 2.0
+| http://github.com/aws/aws-sdk-android/blob/master/LICENSE.txt[Custom License]
 
 | http://greenrobot.org/eventbus[EventBus]
 | Markus Junginger, http://greenrobot.org[greenrobot]
