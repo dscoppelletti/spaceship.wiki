@@ -7,11 +7,11 @@
 
 | http://developer.android.com[Android SDK]
 | http://source.android.com[Android Open Source Project]
-| http://www.apache.org/licenses[Apache License, Version 2.0]
+| http://developer.android.com/studio/terms.html[Android Software Development Kit License]
 
-| http://commons.apache.org/proper/commons-lang[Apache Commons Lang]
-| The Apache Software Foundation
-| Apache License, Version 2.0
+| http://developer.android.com/studio/index.html[Android Studio]
+| http://www.google.com[Google, Inc.], http://www.jetbrains.com[JetBrains s.r.o.]
+| Android Software Development Kit License
 
 | http://github.com/aws/aws-sdk-android[AWS Mobile SDK for Android]
 | Amazon Web Services
@@ -19,11 +19,11 @@
 
 | http://greenrobot.org/eventbus[EventBus]
 | Markus Junginger, http://greenrobot.org[greenrobot]
-| Apache License, Version 2.0
+| http://www.apache.org/licenses[Apache License, Version 2.0]
 
 | http://firebase.google.com/docs/android/setup[Firebase SDK for Android]
-| http://www.google.com[Google, Inc.]
-| http://developer.android.com/studio/terms.html[Android Software Development Kit License]
+| Google, Inc.
+| Android Software Development Kit License
 
 | http://github.com/google/gson[gson]
 | Google, Inc.
