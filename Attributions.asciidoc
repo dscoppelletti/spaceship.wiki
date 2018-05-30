@@ -1,9 +1,4 @@
-Amazon(TM), Amazon Web Services(TM), AWS(TM) and other related names and logos
-are trademarks of Amazon.com, Inc. and/or its affiliates. +
 Android(TM) and other related names and logos are trademarks of Google, Inc. +
-Bluetooth(R) and other related names and logos are registered trademarks of
-Bluetooth SIG, Inc. +
-Firebase(TM) is a trademark of Google, Inc. +
 Google(R) is a registered trademark of Google, Inc. +
 Gradle(TM) is a trademark of Gradle, Inc. +
 Java(R) and other related names and logos are registered trademarks of Oracle

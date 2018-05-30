@@ -6,24 +6,16 @@
 | http://opensource.org/licenses/MIT[MIT License]
 
 | http://developer.android.com[Android SDK]
-| http://source.android.com[Android Open Source Project]
+| http://source.android.com[The Android Open Source Project]
 | http://developer.android.com/studio/terms.html[Android Software Development Kit License]
 
 | http://developer.android.com/studio/index.html[Android Studio]
 | http://www.google.com[Google, Inc.], http://www.jetbrains.com[JetBrains s.r.o.]
 | Android Software Development Kit License
 
-| http://github.com/aws/aws-sdk-android[AWS Mobile SDK for Android]
-| Amazon Web Services
-| http://github.com/aws/aws-sdk-android/blob/master/LICENSE.txt[Custom License]
-
-| http://greenrobot.org/eventbus[EventBus]
-| Markus Junginger, http://greenrobot.org[greenrobot]
-| http://www.apache.org/licenses[Apache License, Version 2.0]
-
-| http://firebase.google.com/docs/android/setup[Firebase SDK for Android]
-| Google, Inc.
-| Android Software Development Kit License
+| http://github.com/Kotlin/dokka[Dokka]
+| JetBrains s.r.o.
+| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
 
 | http://github.com/google/gson[gson]
 | Google, Inc.
@@ -48,6 +40,14 @@
 | http://junit.org[JUnit]
 | http://github.com/junit-team[The JUnit Team]
 | http://www.eclipse.org/legal/epl-v10.html[Eclipse Public License, Version 1.0]
+
+| http://kotlinlang.org[Kotlin]
+| JetBrains s.r.o.
+| Apache License, Version 2.0
+
+| http://github.com/MicroUtils/kotlin-logging[kotlin-logging]
+| http://github.com/MicroUtils[MicroUtils]
+| Apache License, Version 2.0
 
 | http://projectlombok.org[Project Lombok]
 | The Project Lombok Authors
@@ -84,10 +84,6 @@
 | http://www.slf4j.org[SLF4J]
 | http://www.qos.ch[QOS.ch]
 | MIT License
-
-| http://dev.twitter.com/twitterkit/android/overview[Twitter Kit for Android]
-| http://www.twitter.com[Twitter, Inc.]
-| Apache License, Version 2.0
 
 |===
 
