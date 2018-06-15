@@ -87,8 +87,15 @@
 
 |===
 
+|===
+|Documentation|Publisher|License
+
+| http://developer.google.com/docs[Documentation for Android App developers]
+| Google, Inc.
+| http://creativecommons.org/licenses/by/3.0[Creative Commons 3.0 Attribution License]
+
+|===
+
 The Android robot image:http://developer.android.com/images/robot-tiny.png[] is
 reproduced or modified from work created and shared by Google and used according
-to terms described in the
-http://creativecommons.org/licenses/by/3.0[Creative Commons 3.0 Attribution
-License].
+to terms described in the Creative Commons 3.0 Attribution License.
