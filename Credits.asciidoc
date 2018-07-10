@@ -90,6 +90,10 @@
 |===
 |Documentation|Publisher|License
 
+| http://docs.oracle.com/javase/8/docs/api[Java Platform, Standard Edition 8, API Specification]
+| OTN
+| http://www.oracle.com/technetwork/java/javase/terms/license[Custom License]
+
 | http://developer.google.com/docs[Documentation for Android App developers]
 | Google, Inc.
 | http://creativecommons.org/licenses/by/3.0[Creative Commons 3.0 Attribution License]
