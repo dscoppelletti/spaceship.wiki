@@ -3,5 +3,5 @@
 * link:Attributions[Attributions]
 
 Preferences::
-* link:Preferences/Icons.asciidoc[Icons]
+* link:Preferences/Icons[Icons]
 
