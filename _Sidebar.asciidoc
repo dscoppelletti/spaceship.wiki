@@ -1,7 +1,0 @@
-* link:Home[Home]
-* link:Credits[Credits]
-* link:Attributions[Attributions]
-
-Preferences::
-* link:Preferences/Icons[Icons]
-
