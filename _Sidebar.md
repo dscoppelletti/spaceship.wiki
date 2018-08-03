@@ -1,6 +1,5 @@
 * [[Home|Home]]
 * [[Credits|Credits]]
-* [[Attributions|Attributions]
-
-Preferences::
-* [[Icons|Preferences/Icons]]
+* [[Attributions|Attributions]]
+* Preferences
+  * [[Icons|Preferences/Icons]]
