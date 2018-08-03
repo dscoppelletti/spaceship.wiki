@@ -1,2 +1,0 @@
-== Spaceship for Preferences
-

@@ -1,5 +1,3 @@
-== Preference icons
-
 If API < 21, vector drawables are not supported as preference icon, hence you
 have to insert in your project an Image Asset with the following properties:
 
