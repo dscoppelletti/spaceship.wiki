@@ -4,5 +4,5 @@
 
 Preferences::
 
-* link:Preferences-Icons[Icons]
+* link:Preference-Icons[Icons]
 
