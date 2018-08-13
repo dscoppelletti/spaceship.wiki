@@ -1,0 +1,68 @@
+Support Library supports vector drawables, but, if API level < 21, the following
+attributes are not covered:
+
+* Background
+* Compound drawables
+* Selectors
+* Layer lists
+* Preference icons
+* ...
+
+In such cases, you have to insert in your Android Studio project an Image Asset.
+
+== Action Bar and Tab Icons
+
+----
+Icon Type: Action Bar and Tab Icons
+Name: ...
+Asset Type: ...
+Trim: ( ) Yes (.) No
+Padding: 0%
+Theme: HOLO_LIGHT
+----
+
+or
+
+----
+Icon Type: Action Bar and Tab Icons
+Name: ...
+Asset Type: ...
+Trim: ( ) Yes (.) No
+Padding: 0%
+Theme: CUSTOM
+Custom color: ...
+----
+
+== Notification Icons
+
+----
+Icon Type: Notification Icons
+Asset Type: ...
+Trim: ( ) Yes (.) No
+Padding: 0%
+----
+
+=== Custom color
+
+If you would like a custom color, it's a pain!
+
+1. Grab an SVG file with 24x24 size (for example from
+   http://github.com/google/material-design-icons[Material design icons]).
+2. Change the color in the SVG file.
+3. Convert the SVG file in a PNG image asset, for example using
+   http://inkscape.org[Inkscape]:
++
+----
+$ inkscape -f ic_name.svg -e drawable-mdpi/ic_name.png -w 24 -h 24 -z
+$ inkscape -f ic_name.svg -e drawable-hdpi/ic_name.png -w 36 -h 36 -z
+$ inkscape -f ic_name.svg -e drawable-xhdpi/ic_name.png -w 48 -h 48 -z
+$ inkscape -f ic_name.svg -e drawable-xxhdpi/ic_name.png -w 72 -h 72 -z
+----
+
+4. I am confused regarding the need of a particular DPI of the images, however,
+   if you want to set your images to 72 DPI, you can use, for example,
+   http://www.imagemagick.org[ImageMagick]:
++
+----
+$ convert -units PixelsPerInch input.png -density 72 output.png
+----

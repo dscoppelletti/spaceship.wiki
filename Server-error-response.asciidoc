@@ -1,0 +1,38 @@
+The Spaceship Apps use http://square.github.io/retrofit[Retrofit] in order to
+call REST APIs exposed by remote services.
+
+The Retrofit HTTP exceptions (`HttpException`) are usually converted to
+`HttpApplicationException` exceptions using the `toHttpApplicationException`
+extension function. +
+The conversion works at the best provided the response body describing the HTTP
+error complies with the JSON object returned by the default `ErrorController`
+implementation in http://projects.spring.io/spring-boot[Spring Boot] 1.3.4:
+
+|===
+|Key|Value
+
+| `message`
+| The localized message.
+ 
+| `statusCode`</td>
+| The HTTP status code (optional).
+
+| `error`
+| Description of the HTTP status code (optional).
+
+| `exception`
+| Class of the original exception.
+
+| `path`
+| Path of the resource (optional).
+
+| `timestamp`
+| The timestamp of the exception. Represented by a millisecond value that is an
+offset from the _Epoch_.
+
+|===
+
+If the response body doesn't comply with such JSON object, it will be copied as
+is to the message property of the `HttpApplicationException` exception. +
+As fallback, the properties of the `HttpApplicationException` exception are set
+by the properties of the `HttpException` exception as well as possible.

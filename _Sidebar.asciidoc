@@ -2,7 +2,7 @@
 * link:Credits[Credits]
 * link:Attributions[Attributions]
 
-Preferences::
+'''
 
-* link:Preference-Icons[Icons]
-
+* link:Server-error-response[Server error response]
+* link:Vector-drawables-compatibility[Vector drawables compatibility]
