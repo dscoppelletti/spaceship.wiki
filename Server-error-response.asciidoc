@@ -14,7 +14,7 @@ implementation in http://projects.spring.io/spring-boot[Spring Boot] 1.3.4:
 | `message`
 | The localized message.
  
-| `statusCode`</td>
+| `statusCode`
 | The HTTP status code (optional).
 
 | `error`
@@ -33,6 +33,6 @@ offset from the _Epoch_.
 |===
 
 If the response body doesn't comply with such JSON object, it will be copied as
-is to the message property of the `HttpApplicationException` exception. +
+is to the `message` property of the `HttpApplicationException` exception. +
 As fallback, the properties of the `HttpApplicationException` exception are set
 by the properties of the `HttpException` exception as well as possible.

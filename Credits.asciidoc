@@ -17,10 +17,6 @@
 | JetBrains s.r.o.
 | http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
 
-| http://github.com/google/gson[gson]
-| Google, Inc.
-| Apache License, Version 2.0
-
 | http://gradle.org[Gradle]
 | http://gradle.com[Gradle, Inc.]
 | Apache License, Version 2.0
@@ -49,10 +45,6 @@
 | http://github.com/MicroUtils[MicroUtils]
 | Apache License, Version 2.0
 
-| http://projectlombok.org[Project Lombok]
-| The Project Lombok Authors
-| MIT License
-
 | http://google.github.io/material-design-icons[Material design icons]
 | Google, Inc.
 | Apache License, Version 2.0
@@ -61,8 +53,16 @@
 | http://site.mockito.org#who[Mockito contributors]
 | MIT License
 
-| http://square.github.io/okhttp[OkHttp]
+| http://github.com/square/moshi[Moshi]
 | http://square.github.io[Square, Inc.]
+| Apache License, Version 2.0
+
+| http://square.github.io/okhttp[OkHttp]
+| Square, Inc.
+| Apache License, Version 2.0
+
+| http://github.com/square/okio[Okio]
+| Square, Inc.
 | Apache License, Version 2.0
 
 | http://www.guardsquare.com/en/proguard[ProGuard]
