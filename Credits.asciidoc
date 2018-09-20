@@ -17,6 +17,10 @@
 | JetBrains s.r.o.
 | http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
 
+| http://firebase.google.com[Firebase SDK]
+| Google, Inc.
+| Android Software Development Kit License
+
 | http://gradle.org[Gradle]
 | http://gradle.com[Gradle, Inc.]
 | Apache License, Version 2.0

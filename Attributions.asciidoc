@@ -1,4 +1,5 @@
 Android(TM) and other related names and logos are trademarks of Google, Inc. +
+Firebase(TM) is a trademark of Google, Inc. +
 Google(R) is a registered trademark of Google, Inc. +
 Gradle(TM) is a trademark of Gradle, Inc. +
 Java(R) and other related names and logos are registered trademarks of Oracle
