@@ -1,3 +1,4 @@
+AdMob(TM) is a trademark of Google, Inc. +
 Android(TM) and other related names and logos are trademarks of Google, Inc. +
 Firebase(TM) is a trademark of Google, Inc. +
 Google(R) is a registered trademark of Google, Inc. +
