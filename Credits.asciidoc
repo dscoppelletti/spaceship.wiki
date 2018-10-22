@@ -13,6 +13,10 @@
 | http://www.google.com[Google, Inc.], http://www.jetbrains.com[JetBrains s.r.o.]
 | Android Software Development Kit License
 
+| http://www.bouncycastle.org/java.html[Bouncy Castle Crypto APIs]
+| http://www.bouncycastle.org[The Legion of the Bouncy Castle Inc.]
+| http://www.bouncycastle.org/licence.html[Bouncy Castle License]
+
 | http://google.github.io/dagger[Dagger 2]
 | http://github.com/google/dagger/blob/master/AUTHORS[The Dagger Authors]
 | http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
