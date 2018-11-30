@@ -1,5 +1,8 @@
 # Ignored files
 
+# PyCharm
+.idea
+
 # Windows
 Thumbs.db
 

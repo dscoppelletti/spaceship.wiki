@@ -9,10 +9,6 @@
 | http://source.android.com[The Android Open Source Project]
 | http://developer.android.com/studio/terms.html[Android Software Development Kit License]
 
-| http://developer.android.com/studio/index.html[Android Studio]
-| http://www.google.com[Google, Inc.], http://www.jetbrains.com[JetBrains s.r.o.]
-| Android Software Development Kit License
-
 | http://www.bouncycastle.org/java.html[Bouncy Castle Crypto APIs]
 | http://www.bouncycastle.org[The Legion of the Bouncy Castle Inc.]
 | http://www.bouncycastle.org/licence.html[Bouncy Castle License]
@@ -21,21 +17,13 @@
 | http://github.com/google/dagger/blob/master/AUTHORS[The Dagger Authors]
 | http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
 
-| http://github.com/Kotlin/dokka[Dokka]
-| JetBrains s.r.o.
-| Apache License, Version 2.0
-
 | http://firebase.google.com[Firebase SDK]
-| Google, Inc.
-| Android Software Development Kit License
+| http://www.google.com[Google, Inc.]
+| http://developer.android.com/studio/terms.html[Android Software Development Kit License]
 
 | http://developers.google.com/android/guides/overview[Google Play Services]
-| Google, Inc.
-| Android Software Development Kit License
-
-| http://gradle.org[Gradle]
-| http://gradle.com[Gradle, Inc.]
-| Apache License, Version 2.0
+| http://www.google.com[Google, Inc.]
+| http://developer.android.com/studio/terms.html[Android Software Development Kit License]
 
 | http://www.oracle.com/technetwork/java/javase[JDK]
 | http://www.oracle.com/technetwork[OTN]
@@ -45,65 +33,82 @@
 | http://hamcrest.org[hamcrest.org]
 | http://opensource.org/licenses/BSD-3-Clause[The 3-Clause BSD License]
 
-| http://www.json.org[JSON in Java]
-| http://www.crockford.com[Douglas Crockford]
-| MIT License
-
 | http://junit.org[JUnit]
 | http://github.com/junit-team[The JUnit Team]
 | http://www.eclipse.org/legal/epl-v10.html[Eclipse Public License, Version 1.0]
 
 | http://kotlinlang.org[Kotlin]
-| JetBrains s.r.o.
-| Apache License, Version 2.0
+| http://www.jetbrains.com[JetBrains s.r.o.]
+| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
 
 | http://github.com/MicroUtils/kotlin-logging[kotlin-logging]
 | http://github.com/MicroUtils[MicroUtils]
-| Apache License, Version 2.0
+| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
 
 | http://material.io/develop/android[Material Design Components for Android]
-| The Android Open Source Project
-| Apache License, Version 2.0
+| http://source.android.com[The Android Open Source Project]
+| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
 
 | http://google.github.io/material-design-icons[Material design icons]
-| Google, Inc.
-| Apache License, Version 2.0
+| http://www.google.com[Google, Inc.]
+| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
 
 | http://site.mockito.org[Mockito]
 | http://site.mockito.org#who[Mockito contributors]
-| MIT License
+| http://opensource.org/licenses/MIT[MIT License]
 
 | http://github.com/square/moshi[Moshi]
 | http://square.github.io[Square, Inc.]
-| Apache License, Version 2.0
+| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
 
 | http://square.github.io/okhttp[OkHttp]
-| Square, Inc.
-| Apache License, Version 2.0
+| http://square.github.io[Square, Inc.]
+| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
 
 | http://github.com/square/okio[Okio]
-| Square, Inc.
-| Apache License, Version 2.0
+| http://square.github.io[Square, Inc.]
+| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+
+| http://square.github.io/retrofit[Retrofit]
+| http://square.github.io[Square, Inc.]
+| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+
+| http://github.com/ReactiveX/RxAndroid[RxAndroid]
+| http://reactivex.io[The RxAndroid authors]
+| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+
+| http://github.com/ReactiveX/RxJava[RxJava]
+| http://reactivex.io[RxJava Contributors]
+| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+
+| http://www.slf4j.org[SLF4J]
+| http://www.qos.ch[QOS.ch]
+| http://opensource.org/licenses/MIT[MIT License]
+
+|===
+
+|===
+|Tool|Publisher|License
+
+| http://developer.android.com/studio/index.html[Android Studio]
+| http://www.google.com[Google, Inc.], http://www.jetbrains.com[JetBrains s.r.o.]
+| http://developer.android.com/studio/terms.html[Android Software Development Kit License]
+
+| http://github.com/Kotlin/dokka[Dokka]
+| http://www.jetbrains.com[JetBrains s.r.o.]
+| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+
+| http://www.genymotion.com[Genymotion]
+| http://www.genymobile.com[Genymobile SAS]
+| http://www.genymotion.com/legal/terms-and-conditions[Free for Personal Use]
+
+| http://gradle.org[Gradle]
+| http://gradle.com[Gradle, Inc.]
+| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
 
 | http://www.guardsquare.com/en/proguard[ProGuard]
 | http://www.guardsquare.com[GuardSquare nv.]
 | http://www.gnu.org/licenses/old-licenses/gpl-2.0.html[GPL, Version 2.0]
-
-| http://square.github.io/retrofit[Retrofit]
-| Square, Inc.
-| Apache License, Version 2.0
-
-| http://github.com/ReactiveX/RxAndroid[RxAndroid]
-| http://reactivex.io[The RxAndroid authors]
-| Apache License, Version 2.0
-
-| http://github.com/ReactiveX/RxJava[RxJava]
-| http://reactivex.io[RxJava Contributors]
-| Apache License, Version 2.0
-
-| http://www.slf4j.org[SLF4J]
-| http://www.qos.ch[QOS.ch]
-| MIT License
 
 |===
 
@@ -111,11 +116,11 @@
 |Documentation|Publisher|License
 
 | http://docs.oracle.com/javase/8/docs/api[Java Platform, Standard Edition 8, API Specification]
-| OTN
+| http://www.oracle.com/technetwork[OTN]
 | http://www.oracle.com/technetwork/java/javase/terms/license[Custom License]
 
 | http://developer.android.com/docs[Documentation for Android App developers]
-| Google, Inc.
+| http://www.google.com[Google, Inc.]
 | http://developer.android.com/license[Custom License]
 
 |===
