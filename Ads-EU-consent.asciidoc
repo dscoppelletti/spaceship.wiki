@@ -25,11 +25,11 @@ SDK.
 
 === Singleton object ===
 
-Consent SDK uses a singleton object `ConsentInformation` so that it will stay
-in memory during the whole execution of the App.
+Consent SDK uses a singleton object `ConsentInformation` hence it will stay in
+memory during the whole execution of the App.
 
 Spaceship for AdMob uses an activity with a `ViewModel` object from
-{AAC}[Android Architecture Components] so that all the data will be removed from
+{AAC}[Android Architecture Components] hence all the data will be removed from
 memory after the consent process. +
 Actually Spaceship for AdMob uses a singleton object `ConsentStatusObservable`,
 but it is only a `LiveData` object that contains the user's choice as a value
@@ -39,14 +39,9 @@ from the enumeration `ConsentStatus`.
 
 Consent SDK stores the `ConsentData` object in a `SharedPrefereces` file, but
 `SharedPreferences` objects are more suitable for a _relatively small collection
-of key-values_ footnote:[{SharedPreferences}[Save key-value data]], whereas
+of key-values_ (see {SharedPreferences}[Save key-value data]), whereas
 `ConsentData` has two huge collections of Ad providers (currently 199 items in
-each collections) footnote:[Consent SDK uses two collections of Ad providers in
-order to check whether the provider list is changed after the last time the user
-has been prompted for her consent. Spaceship for AdMob does not need two
-collections of Ad providers in its `ConsentData`: Spaceship for AdMob can
-compare the collection stored in `ConsentData` with the collection loaded from
-Google Ads service.]. +
+each collections). +
 Each activity that wants to know the user's choice should execute the method
 `getConsentStatus` of the `ConsentInformation` object, but this method loads
 the entire `ConsentData` object from the `SharedPreferences` file and
@@ -57,9 +52,16 @@ to the App. +
 Each activity that wants to know the user's choice simply has to register an
 `Observer` to the `LiveData` exposed by the `ConsentStatusObservable` object.
 
+Consent SDK uses two collections of Ad providers in order to check whether the
+provider list is changed after the last time the user has been prompted for her
+consent. +
+Spaceship for AdMob does not need two collections of Ad providers in its
+`ConsentData`: Spaceship for AdMob can compare the collection stored in
+`ConsentData` with the collection loaded from Google Ads service.
+
 === HTML ===
 
-Consent SDK uses a `WebView` for the user-interface: you can modify or localize
+Consent SDK uses a `WebView` for the user interface: you can modify or localize
 the text by modifying the asset file `consentform.html`, but this HTML page
 contains three forms and a bunch of JavaScript code (text, format and logic in
 one file!), so the customization can be clumsy.
