@@ -1,7 +1,7 @@
-The Spaceship Apps use http://square.github.io/retrofit[Retrofit] in order to
-call REST APIs exposed by remote services.
+Spaceship Apps use http://square.github.io/retrofit[Retrofit] in order to call
+REST APIs exposed by remote services.
 
-The Retrofit HTTP exceptions (`HttpException`) are usually converted to
+Retrofit HTTP exceptions (`HttpException`) are usually converted to
 `HttpApplicationException` exceptions using the `toHttpApplicationException`
 extension function. +
 The conversion works at the best provided the response body describing the HTTP

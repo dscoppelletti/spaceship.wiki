@@ -4,5 +4,6 @@
 
 '''
 
+* link:Ads-EU-consent[Ads EU consent]
 * link:Server-error-response[Server error response]
 * link:Vector-drawables-compatibility[Vector drawables compatibility]
