@@ -1,13 +1,23 @@
+:AndroidCompany: http://source.android.com[The Android Open Source Project]
+:GoogleCompany: http://www.google.com[Google, Inc.]
+:JetBrainsCompany: http://www.jetbrains.com[JetBrains s.r.o.]
+:OracleCompany: http://www.oracle.com/technetwork[OTN]
+:SquareCompany: http://square.github.io[Square, Inc.]
+:AndroidLicense: http://developer.android.com/studio/terms.html[Android Software Development Kit License]
+:ApacheLicense: http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+:JavaLicense: http://www.oracle.com/technetwork/java/javase/terms/license[Custom License]
+:MITLicense: http://opensource.org/licenses/MIT[MIT License]
+
 |===
 |Component|Publisher|License
 
 | http://noveogroup.github.io/android-logger[Android Logger]
 | http://noveogroup.com[Noveo Group]
-| http://opensource.org/licenses/MIT[MIT License]
+| {MITLicense}
 
 | http://developer.android.com[Android SDK]
-| http://source.android.com[The Android Open Source Project]
-| http://developer.android.com/studio/terms.html[Android Software Development Kit License]
+| {AndroidCompany}
+| {AndroidLicense}
 
 | http://www.bouncycastle.org/java.html[Bouncy Castle Crypto APIs]
 | http://www.bouncycastle.org[The Legion of the Bouncy Castle Inc.]
@@ -15,19 +25,19 @@
 
 | http://google.github.io/dagger[Dagger 2]
 | http://github.com/google/dagger/blob/master/AUTHORS[The Dagger Authors]
-| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+| {ApacheLicense}
 
 | http://firebase.google.com[Firebase SDK]
-| http://www.google.com[Google, Inc.]
-| http://developer.android.com/studio/terms.html[Android Software Development Kit License]
+| {GoogleCompany}
+| {AndroidLicense}
 
 | http://developers.google.com/android/guides/overview[Google Play Services]
-| http://www.google.com[Google, Inc.]
-| http://developer.android.com/studio/terms.html[Android Software Development Kit License]
+| {GoogleCompany}
+| {AndroidLicense}
 
 | http://www.oracle.com/technetwork/java/javase[JDK]
-| http://www.oracle.com/technetwork[OTN]
-| http://www.oracle.com/technetwork/java/javase/terms/license[Custom License]
+| {OracleCompany}
+| {JavaLicense}
 
 | http://hamcrest.org/JavaHamcrest[Java Hamcrest]
 | http://hamcrest.org[hamcrest.org]
@@ -38,52 +48,52 @@
 | http://www.eclipse.org/legal/epl-v10.html[Eclipse Public License, Version 1.0]
 
 | http://kotlinlang.org[Kotlin]
-| http://www.jetbrains.com[JetBrains s.r.o.]
-| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+| {JetBrainsCompany}
+| {ApacheLicense}
 
 | http://github.com/MicroUtils/kotlin-logging[kotlin-logging]
 | http://github.com/MicroUtils[MicroUtils]
-| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+| {ApacheLicense}
 
 | http://material.io/develop/android[Material Design Components for Android]
-| http://source.android.com[The Android Open Source Project]
-| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+| {AndroidCompany}
+| {ApacheLicense}
 
 | http://google.github.io/material-design-icons[Material design icons]
-| http://www.google.com[Google, Inc.]
-| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+| {GoogleCompany}
+| {ApacheLicense}
 
 | http://site.mockito.org[Mockito]
 | http://site.mockito.org#who[Mockito contributors]
-| http://opensource.org/licenses/MIT[MIT License]
+| {MITLicense}
 
 | http://github.com/square/moshi[Moshi]
-| http://square.github.io[Square, Inc.]
-| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+| {SquareCompany}
+| {ApacheLicense}
 
 | http://square.github.io/okhttp[OkHttp]
-| http://square.github.io[Square, Inc.]
-| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+| {SquareCompany}
+| {ApacheLicense}
 
 | http://github.com/square/okio[Okio]
-| http://square.github.io[Square, Inc.]
-| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+| {SquareCompany}
+| {ApacheLicense}
 
 | http://square.github.io/retrofit[Retrofit]
-| http://square.github.io[Square, Inc.]
-| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+| {SquareCompany}
+| {ApacheLicense}
 
 | http://github.com/ReactiveX/RxAndroid[RxAndroid]
 | http://reactivex.io[The RxAndroid authors]
-| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+| {ApacheLicense}
 
 | http://github.com/ReactiveX/RxJava[RxJava]
 | http://reactivex.io[RxJava Contributors]
-| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+| {ApacheLicense}
 
 | http://www.slf4j.org[SLF4J]
 | http://www.qos.ch[QOS.ch]
-| http://opensource.org/licenses/MIT[MIT License]
+| {MITLicense}
 
 |===
 
@@ -91,12 +101,12 @@
 |Tool|Publisher|License
 
 | http://developer.android.com/studio/index.html[Android Studio]
-| http://www.google.com[Google, Inc.], http://www.jetbrains.com[JetBrains s.r.o.]
-| http://developer.android.com/studio/terms.html[Android Software Development Kit License]
+| {GoogleCompany}, {JetBrainsCompany}
+| {AndroidLicense}
 
 | http://github.com/Kotlin/dokka[Dokka]
-| http://www.jetbrains.com[JetBrains s.r.o.]
-| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+| {JetBrainsCompany}
+| {ApacheLicense}
 
 | http://www.genymotion.com[Genymotion]
 | http://www.genymobile.com[Genymobile SAS]
@@ -104,7 +114,11 @@
 
 | http://gradle.org[Gradle]
 | http://gradle.com[Gradle, Inc.]
-| http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+| {ApacheLicense}
+
+| http://github.com/ben-manes/gradle-versions-plugin[Gradle Versions Plugin]
+| http://github.com/ben-manes[Ben Manes]
+| {ApacheLicense}
 
 | http://www.guardsquare.com/en/proguard[ProGuard]
 | http://www.guardsquare.com[GuardSquare nv.]
@@ -116,11 +130,11 @@
 |Documentation|Publisher|License
 
 | http://docs.oracle.com/javase/8/docs/api[Java Platform, Standard Edition 8, API Specification]
-| http://www.oracle.com/technetwork[OTN]
-| http://www.oracle.com/technetwork/java/javase/terms/license[Custom License]
+| {OracleCompany}
+| {JavaLicense}
 
 | http://developer.android.com/docs[Documentation for Android App developers]
-| http://www.google.com[Google, Inc.]
+| {GoogleCompany}
 | http://developer.android.com/license[Custom License]
 
 |===
