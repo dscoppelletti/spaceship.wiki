@@ -18,7 +18,7 @@ of the dependencies info from their `pom.xml` files.
 Unfortunately the `OssLicensesMenuActivity` activity from the library is merely
 a list of dependencies ID.
 
-image::oss-licenses/list.png[alt="List",width=1440,height=2960]
+image::oss-licenses/list.png[alt="List",width=360,height=740,align="center"]
 
 NOTE: I tried to set the activity title using the static method
 `setActivityTitle` but it does not seem to work, maybe because of the theme I
@@ -41,7 +41,7 @@ the license of the libraries. +
 If you touch a dependency in the list, you get a screen that displays just the
 Web address of the license and you can visit it by the browser; that's it.
 
-image::oss-licenses/detail.png[alt="Detail",width=1440,height=2960]
+image::oss-licenses/detail.png[alt="Detail",width=360,height=740,align="center"]
 
 == Spaceship Library ==
 
@@ -49,7 +49,7 @@ I have developed my own `CreditsActivity` activity in
 {SpaceshipPreference}[Spaceship Library for Preferences] to display the credits
 of an App reading the data from an XML resource.
 
-image::oss-licenses/credits.png[alt="Spaceship Library",width=1440,height=2960]
+image::oss-licenses/credits.png[alt="Spaceship Library",width=360,height=740,align="center"]
 
 The activity displays a list of libraries; for each library it displays the
 friendly name, the owner, and the license, and each of these properties can be
