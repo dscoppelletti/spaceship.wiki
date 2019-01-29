@@ -1,0 +1,72 @@
+:icons: font
+:imagesdir: http://www.scoppelletti.it/spaceship/images
+:OssLicenses: http://developers.google.com/android/guides/opensource
+:SpaceshipPreference: http://github.com/dscoppelletti/spaceship/tree/master/spaceship-preference
+
+It is up to every developer to appropriately display the notices to comply with
+the license requirements of open source libraries.
+
+== Google Play Services tool ==
+
+Google Play services includes a {OssLicenses}[tool] designed to give developers
+an easy way to express the Open Source software notices of libraries used in
+their apps.
+
+The benefit from this tool is the Gradle plug-in that automates the extractions
+of the dependencies info from their `pom.xml` files.
+
+Unfortunately the `OssLicensesMenuActivity` activity from the library is merely
+a list of dependencies ID.
+
+image::oss-licenses/list.png[alt="List",width=1440,height=2960]
+
+NOTE: I tried to set the activity title using the static method
+`setActivityTitle` but it does not seem to work, maybe because of the theme I
+set to the App (I have not investigated though).
+
+So you get the list of all of the dependencies your App uses (both direct and
+transitive). I think it is too detailed:
+
+. The dependency ID __groupId__``:``__artifactId__``:``__version__ is is not a
+friendly name: your user maybe know about Firebase but
+`com.google.firebase:firebase-config:16.1.3` could mean nothing for her, so what
+credit you give to Firebase?
+. All of the dependencies composing a _logical_ library share the same owner and
+license.
+. Some of the transitive dependencies are just implementation details of the
+direct dependencies of your App: I think I could avoid to give them credit.
+
+Furthermore the offered list lacks of any information about both the owner and
+the license of the libraries. +
+If you touch a dependency in the list, you get a screen that displays just the
+Web address of the license and you can visit it by the browser; that's it.
+
+image::oss-licenses/detail.png[alt="Detail",width=1440,height=2960]
+
+== Spaceship Library ==
+
+I have developed my own `CreditsActivity` activity in
+{SpaceshipPreference}[Spaceship Library for Preferences] to display the credits
+of an App reading the data from an XML resource.
+
+image::oss-licenses/credits.png[alt="Spaceship Library",width=1440,height=2960]
+
+The activity displays a list of libraries; for each library it displays the
+friendly name, the owner, and the license, and each of these properties can be
+a link you can visit by the browser.
+
+The list of libraries can not be compiled automatically:
+
+. You could group the dependencies by `groupId`, but there is no element in
+`pom.xml` containing the friendly name of the library as the group:
+.. `name` and `description` may be related to each dependency and neither of the
+elements is mandatory.
+. Any of the elements `organization`, `developers`, and `contributors` may be
+used as the owner of the library but:
+.. they may be related to each dependency;
+.. none of them is mandatory;
+.. a common convention does not exist.
+. All of the dependencies composing a library likely shares the same license,
+but the `licenses` element may contains more than one `license` element.
+. You should be able to choose to which libraries you want to give credit: you
+can pick any library among both direct and transitive dependencies.
