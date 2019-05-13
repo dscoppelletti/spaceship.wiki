@@ -6,7 +6,6 @@
 :gson: http://github.com/google/gson
 :moshi: http://github.com/square/moshi
 :retrofit: http://square.github.io/retrofit
-:RxJava: http://github.com/ReactiveX/RxJava
 :SharedPreferences: http://developer.android.com/training/data-storage/shared-preferences
 :SpaceshipAds: http://github.com/dscoppelletti/spaceship/tree/master/spaceship-ads
 :SpaceshipHtml: http://github.com/dscoppelletti/spaceship/tree/master/spaceship-html
@@ -144,7 +143,7 @@ Spaceship for AdMob does not provide this feature, maybe it will in the future.
 
 | Background execution
 | `AsyncTask`
-| {RxJava}[RxJava]
+| Kotlin coroutines
 
 | HTTP client
 | `HttpURLConnection`

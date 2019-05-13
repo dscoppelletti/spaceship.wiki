@@ -11,11 +11,15 @@
 |===
 |Component|Owner|License
 
+| http://developer.android.com/jetpack[Android Jetpack]
+| {AndroidCompany}
+| {ApacheLicense}
+
 | http://noveogroup.github.io/android-logger[Android Logger]
 | http://noveogroup.com[Noveo Group]
 | {MITLicense}
 
-| http://developer.android.com[Android SDK]
+| http://developer.android.com[Android Platform]
 | {AndroidCompany}
 | {AndroidLicense}
 
@@ -23,7 +27,7 @@
 | http://www.bouncycastle.org[The Legion of the Bouncy Castle Inc.]
 | http://www.bouncycastle.org/licence.html[Bouncy Castle License]
 
-| http://google.github.io/dagger[Dagger 2]
+| http://google.github.io/dagger[Dagger]
 | http://github.com/google/dagger/blob/master/AUTHORS[The Dagger Authors]
 | {ApacheLicense}
 
@@ -83,14 +87,6 @@
 | {SquareCompany}
 | {ApacheLicense}
 
-| http://github.com/ReactiveX/RxAndroid[RxAndroid]
-| http://reactivex.io[The RxAndroid authors]
-| {ApacheLicense}
-
-| http://github.com/ReactiveX/RxJava[RxJava]
-| http://reactivex.io[RxJava Contributors]
-| {ApacheLicense}
-
 | http://www.slf4j.org[SLF4J]
 | http://www.qos.ch[QOS.ch]
 | {MITLicense}
@@ -119,10 +115,6 @@
 | http://github.com/ben-manes/gradle-versions-plugin[Gradle Versions Plugin]
 | http://github.com/ben-manes[Ben Manes]
 | {ApacheLicense}
-
-| http://www.guardsquare.com/en/proguard[ProGuard]
-| http://www.guardsquare.com[GuardSquare nv.]
-| http://www.gnu.org/licenses/old-licenses/gpl-2.0.html[GPL, Version 2.0]
 
 |===
 
