@@ -27,7 +27,7 @@
 | http://www.bouncycastle.org[The Legion of the Bouncy Castle Inc.]
 | http://www.bouncycastle.org/licence.html[Bouncy Castle License]
 
-| http://google.github.io/dagger[Dagger]
+| http://google.github.io/dagger[Dagger 2]
 | http://github.com/google/dagger/blob/master/AUTHORS[The Dagger Authors]
 | {ApacheLicense}
 
@@ -75,7 +75,7 @@
 | {SquareCompany}
 | {ApacheLicense}
 
-| http://square.github.io/okhttp[OkHttp]
+| http://square.github.io/okhttp[OkHttp 3]
 | {SquareCompany}
 | {ApacheLicense}
 
@@ -83,7 +83,7 @@
 | {SquareCompany}
 | {ApacheLicense}
 
-| http://square.github.io/retrofit[Retrofit]
+| http://square.github.io/retrofit[Retrofit 2]
 | {SquareCompany}
 | {ApacheLicense}
 
