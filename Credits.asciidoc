@@ -35,6 +35,10 @@
 | {GoogleCompany}
 | {AndroidLicense}
 
+| http://cloud.google.com/maps-platform[Google Maps Platform]
+| {GoogleCompany}
+| http://cloud.google.com/maps-platform/terms[Google Maps Platform Terms of Service]
+
 | http://developers.google.com/android/guides/overview[Google Play Services]
 | {GoogleCompany}
 | {AndroidLicense}
