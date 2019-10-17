@@ -18,9 +18,8 @@ Area (EEA). +
 To support publishers in meeting their duties under this policy, Google offers a
 {ConsentSDK}[Consent SDK].
 
-I have developed my own Consent components in {SpaceshipAds}[Spaceship Library
-for AdMob] because of some weak spot I have found in Google Mobile Ads Consent
-SDK.
+I have developed my own Consent components in {SpaceshipAds}[Spaceship for
+AdMob] because of some weak spot I have found in Google Mobile Ads Consent SDK.
 
 === Singleton object ===
 
@@ -126,8 +125,7 @@ and you do not need to deal with test devices.
 
 == Other differences ==
 
-Here are not really weak spots but only difference between Consent SDK and
-Spaceship for AdMob.
+Here are some difference between Consent SDK and Spaceship for AdMob.
 
 === Ad-free version ===
 
