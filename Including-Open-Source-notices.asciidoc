@@ -43,7 +43,7 @@ Web address of the license and you can visit it by the browser; that's it.
 
 image::oss-licenses/detail.png[alt="Detail",width=360,height=740,align="center"]
 
-== Spaceship Library ==
+== Spaceship Library
 
 I have developed my own `CreditsActivity` activity in
 {SpaceshipPreference}[Spaceship Library for Preferences] to display the credits

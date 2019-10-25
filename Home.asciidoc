@@ -1,5 +1,15 @@
+:BaseUrl: http://github.com/dscoppelletti/spaceship/tree/master/
 == Spaceship
 
 image:http://www.scoppelletti.it/spaceship/images/spaceship.gif[]
 Libraries for building http://developer.android.com[Android] Apps.
 
+* {BaseUrl}spaceship-stdlib[Spaceship Standard Library]
+* {BaseUrl}spaceship-ui[Spaceship for User Interface]
+* {BaseUrl}spaceship-html[Spaceship for HTML]
+* {BaseUrl}spaceship-preferences[Spaceship for Preferences]
+* {BaseUrl}spaceship-security[Spaceship for Security]
+* {BaseUrl}spaceship-http[Spaceship for HTTP]
+* {BaseUrl}spaceship-http-ui[Spaceship for HTTP (UI)]
+* {BaseUrl}spaceship-gms[Spaceship for Google Play Services]
+* {BaseUrl}spaceship-ads[Spaceship for AdMob]

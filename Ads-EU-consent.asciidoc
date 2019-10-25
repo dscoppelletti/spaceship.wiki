@@ -19,9 +19,9 @@ To support publishers in meeting their duties under this policy, Google offers a
 {ConsentSDK}[Consent SDK].
 
 I have developed my own Consent components in {SpaceshipAds}[Spaceship for
-AdMob] because of some weak spot I have found in Google Mobile Ads Consent SDK.
+AdMob] because of some flaws I have found in Google Mobile Ads Consent SDK.
 
-=== Singleton object ===
+=== Singleton object
 
 Consent SDK uses a singleton object `ConsentInformation` hence it will stay in
 memory during the whole execution of the App.
@@ -33,7 +33,7 @@ Actually Spaceship for AdMob uses a singleton object `ConsentStatusObservable`,
 but it is only a `LiveData` object that contains the user's choice as a value
 from the enumeration `ConsentStatus`.
 
-=== Preferences ===
+=== Preferences
 
 Consent SDK stores the `ConsentData` object in a `SharedPrefereces` file, but
 `SharedPreferences` objects are more suitable for a _relatively small collection
@@ -57,7 +57,7 @@ Spaceship for AdMob does not need two collections of Ad providers in its
 `ConsentData`: Spaceship for AdMob can compare the collection stored in
 `ConsentData` with the collection loaded from Google Ads service.
 
-=== HTML ===
+=== HTML
 
 Consent SDK uses a `WebView` for the user interface: you can modify or localize
 the text by modifying the asset file `consentform.html`, but this HTML page
@@ -69,9 +69,9 @@ consent process) and the text is contained in a usual resources file
 `strings.xml` hence you can easily localize the text (Italian localization is
 already provided). +
 Moreover you can style the text as HTML thank to the use of
-{SpaceshipHtml}[Spaceship Library for HTML].
+{SpaceshipHtml}[Spaceship for HTML].
 
-=== Change or revoke consent ===
+=== Change or revoke consent
 
 It is important that the user is able to change or revoke the consent they have
 provided at any time, but no sample is provided by
@@ -91,10 +91,10 @@ In both way, `AdConsentActivity` updates the `LiveData` exposed by the
 `ConsentStatusObservable` object so that all the observer activities will be
 notified about the user's choice.
 
-=== Users under the age of consent ===
+=== Users under the age of consent
 
 If the user is under the age of consent (usually 16 years old), you cannot
-collect her data hence the ads cannot be personalized.
+collect her data hence the ads cannot be personalized. +
 Google Mobile Ads SDK and Consent SDK expose the TFUA (Tag For Users under the
 Age of Consent in Europe), but it is up to you to know how to be aware that the
 user is under the age of consent.
@@ -106,7 +106,7 @@ better than this unless it requires the user to sign up, fill her profile and
 send a copy of some document that proves her declarations. This is out of scope
 of any simple App that shows Ads.
 
-=== Testing ===
+=== Testing
 
 Consent SDK allows you to simulate whether the user is in EEA or not for testing
 purpose. You have to follow these steps:
@@ -123,18 +123,18 @@ At least, emulators are automatically recognized as test devices.
 Spaceship for AdMob has the property `debugGeography` in its `AdsConfig` class
 and you do not need to deal with test devices.
 
-== Other differences ==
+== Other differences
 
 Here are some difference between Consent SDK and Spaceship for AdMob.
 
-=== Ad-free version ===
+=== Ad-free version
 
 Using Consent SDK, you can allow the user to choose to pay for an Ad-free
 version of the App, but it is up to you to manage such option.
 
 Spaceship for AdMob does not provide this feature, maybe it will in the future.
 
-=== Technologies ===
+=== Technologies
 
 |===
 | |Consent SDK|Spaceship for AdMob
@@ -153,7 +153,7 @@ Spaceship for AdMob does not provide this feature, maybe it will in the future.
 
 |===
 
-== AdMob mediation ==
+== AdMob mediation
 
 AdMob mediation allows you to use other Ad networks, but in such case Consent
 SDK acts merely as a client for Google Ads service in order to check if the
