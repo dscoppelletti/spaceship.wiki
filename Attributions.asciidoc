@@ -6,7 +6,5 @@ Google(R) is a registered trademark of Google, Inc. +
 Gradle(TM) is a trademark of Gradle, Inc. +
 Java(R) and other related names and logos are registered trademarks of Oracle
 Corp. and/or its affiliates. +
-Spring(R) and other related names and logos are trademarks or registered
-trademarks of Pivotal Software, Inc. +
 Other names and logos mentioned in this work may be trademarks of their
 respective owners. +
