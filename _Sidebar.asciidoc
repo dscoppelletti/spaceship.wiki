@@ -6,4 +6,4 @@
 
 * link:Ads-EU-consent[Ads EU consent]
 * link:Including-Open-Source-notices[Including Open Source notices]
-* link:Vector-drawables-compatibility[Vector drawables compatibility]
+* link:Vector-Drawables-compatibility[Vector Drawables compatibility]

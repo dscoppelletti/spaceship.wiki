@@ -1,4 +1,4 @@
-Support Library supports vector drawables, but, if API level < 21, the following
+Support Library supports Vector Drawables, but, if API level < 21, the following
 attributes are not covered:
 
 * Background
@@ -66,3 +66,7 @@ $ inkscape -f ic_name.svg -e drawable-xxhdpi/ic_name.png -w 72 -h 72 -z
 ----
 $ convert -units PixelsPerInch input.png -density 72 output.png
 ----
+
+== References
+
+* http://proandroiddev.com/using-vector-drawables-as-google-map-markers-on-android-1eb69790fc61[Using Vector Drawables as Google Map Markers on Android]
