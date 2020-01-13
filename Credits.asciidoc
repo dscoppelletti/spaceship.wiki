@@ -27,6 +27,10 @@
 | http://www.bouncycastle.org[The Legion of the Bouncy Castle Inc.]
 | http://www.bouncycastle.org/licence.html[Bouncy Castle License]
 
+| http://commons.apache.org/proper/commons-lang[Commons Lang]
+| http://commons.apache.org/proper/commons-lang/team.html[Commons Lang Team]
+| {ApacheLicense}
+
 | http://google.github.io/dagger[Dagger 2]
 | http://github.com/google/dagger/blob/master/AUTHORS[The Dagger Authors]
 | {ApacheLicense}
@@ -95,6 +99,14 @@
 | http://www.qos.ch[QOS.ch]
 | {MITLicense}
 
+| http://github.com/zxing/zxing[ZXing ("Zebra Crossing")]
+| ZXing authors
+| {ApacheLicense}
+
+| http://github.com/journeyapps/zxing-android-embedded[ZXing Android Embedded]
+| ZXing authors, http://journeyapps.com[Journey Mobile]
+| {ApacheLicense}
+
 |===
 
 |===
@@ -120,6 +132,14 @@
 | http://github.com/ben-manes[Ben Manes]
 | {ApacheLicense}
 
+| http://projectlombok.org[Project Lombok]
+| https://projectlombok.org/credits[Authors and contributors]
+| {MITLicense}
+
+| http://maven.apache.org[Maven]
+| http://maven.apache.org/team.html[The Maven Team]
+| {ApacheLicense}
+
 |===
 
 |===
@@ -135,7 +155,8 @@
 
 |===
 
-The Android robot image:http://developer.android.com/images/robot-tiny.png[] is
-reproduced or modified from work created and shared by Google and used according
-to terms described in the
+The Android robot
+image:http://www.scoppelletti.it/spaceship/images/android-logo/drawable-mdpi/ic_android.png[]
+is reproduced or modified from work created and shared by Google and used
+according to terms described in the
 http://creativecommons.org/licenses/by/3.0[Creative Commons 3.0 Attribution License].

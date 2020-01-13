@@ -6,6 +6,7 @@ Libraries for building http://developer.android.com[Android] Apps.
 
 * {BaseUrl}spaceship-stdlib[Spaceship Standard Library]
 * {BaseUrl}spaceship-ui[Spaceship for User Interface]
+* {BaseUrl}spaceship-json[Spaceship for JSON]
 * {BaseUrl}spaceship-html[Spaceship for HTML]
 * {BaseUrl}spaceship-preferences[Spaceship for Preferences]
 * {BaseUrl}spaceship-security[Spaceship for Security]

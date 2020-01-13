@@ -1,10 +1,17 @@
 AdMob(TM) is a trademark of Google, Inc. +
 Android(TM) and other related names and logos are trademarks of Google, Inc. +
+Apache(R) and the Apache feather logo are trademarks of The Apache Software
+Foundation. +
+Apache Commons(TM) and the Apache Commons project logos are trademarks of The
+Apache Software Foundation. +
+Apache Commons Lang(TM) is a trademark of The Apache Software Foundation. +
 Firebase(TM) is a trademark of Google, Inc. +
 Genymotion is a trademark of Genymobile SAS +
 Google(R) is a registered trademark of Google, Inc. +
 Gradle(TM) is a trademark of Gradle, Inc. +
 Java(R) and other related names and logos are registered trademarks of Oracle
 Corp. and/or its affiliates. +
+Maven(TM) is a trademark of The Apache Software Foundation. +
+QR code is a trademark of Denso Wave, inc. +
 Other names and logos mentioned in this work may be trademarks of their
 respective owners. +
