@@ -5,6 +5,7 @@
 :SquareCompany: http://square.github.io[Square, Inc.]
 :AndroidLicense: http://developer.android.com/studio/terms.html[Android Software Development Kit License]
 :ApacheLicense: http://www.apache.org/licenses/LICENSE-2.0[Apache License, Version 2.0]
+:BSD3License: http://opensource.org/licenses/BSD-3-Clause[The 3-Clause BSD License]
 :JavaLicense: http://www.oracle.com/technetwork/java/javase/terms/license[Custom License]
 :MITLicense: http://opensource.org/licenses/MIT[MIT License]
 
@@ -39,10 +40,6 @@
 | {GoogleCompany}
 | {AndroidLicense}
 
-| http://cloud.google.com/maps-platform[Google Maps Platform]
-| {GoogleCompany}
-| http://cloud.google.com/maps-platform/terms[Google Maps Platform Terms of Service]
-
 | http://developers.google.com/android/guides/overview[Google Play Services]
 | {GoogleCompany}
 | {AndroidLicense}
@@ -50,14 +47,6 @@
 | http://www.oracle.com/technetwork/java/javase[JDK]
 | {OracleCompany}
 | {JavaLicense}
-
-| http://hamcrest.org/JavaHamcrest[Java Hamcrest]
-| http://hamcrest.org[hamcrest.org]
-| http://opensource.org/licenses/BSD-3-Clause[The 3-Clause BSD License]
-
-| http://junit.org[JUnit]
-| http://github.com/junit-team[The JUnit Team]
-| http://www.eclipse.org/legal/epl-v10.html[Eclipse Public License, Version 1.0]
 
 | http://kotlinlang.org[Kotlin]
 | {JetBrainsCompany}
@@ -74,10 +63,6 @@
 | http://google.github.io/material-design-icons[Material design icons]
 | {GoogleCompany}
 | {ApacheLicense}
-
-| http://site.mockito.org[Mockito]
-| http://site.mockito.org#who[Mockito contributors]
-| {MITLicense}
 
 | http://github.com/square/moshi[Moshi]
 | {SquareCompany}
@@ -99,13 +84,13 @@
 | http://www.qos.ch[QOS.ch]
 | {MITLicense}
 
-| http://github.com/zxing/zxing[ZXing ("Zebra Crossing")]
-| ZXing authors
+| http://github.com/JakeWharton/ThreeTenABP[ThreeTen Android Backport]
+| http://jakewharton.com[Jake Wharton]
 | {ApacheLicense}
 
-| http://github.com/journeyapps/zxing-android-embedded[ZXing Android Embedded]
-| ZXing authors, http://journeyapps.com[Journey Mobile]
-| {ApacheLicense}
+| http://www.threeten.org/threetenbp[ThreeTen Backport]
+| http://www.threeten.org[The ThreeTen project]
+| {BSD3License}
 
 |===
 
@@ -132,6 +117,18 @@
 | http://github.com/ben-manes[Ben Manes]
 | {ApacheLicense}
 
+| http://hamcrest.org/JavaHamcrest[Java Hamcrest]
+| http://hamcrest.org[hamcrest.org]
+| {BSD3License}
+
+| http://www.jetbrains.com/idea[IntelliJ IDEA]
+| {JetBrainsCompany}
+| Community Edition
+
+| http://junit.org[JUnit]
+| http://github.com/junit-team[The JUnit Team]
+| http://www.eclipse.org/legal/epl-v10.html[Eclipse Public License, Version 1.0]
+
 | http://projectlombok.org[Project Lombok]
 | https://projectlombok.org/credits[Authors and contributors]
 | {MITLicense}
@@ -139,6 +136,10 @@
 | http://maven.apache.org[Maven]
 | http://maven.apache.org/team.html[The Maven Team]
 | {ApacheLicense}
+
+| http://site.mockito.org[Mockito]
+| http://site.mockito.org#who[Mockito contributors]
+| {MITLicense}
 
 |===
 
