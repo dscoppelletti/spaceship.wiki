@@ -36,9 +36,21 @@
 | http://github.com/google/dagger/blob/master/AUTHORS[The Dagger Authors]
 | {ApacheLicense}
 
+| http://explayer.dev[ExoPlayer]
+| http://opensource.google[Google Open Source]
+| {ApacheLicense}
+
+| http://developers.facebook.com/docs/android[Facebook SDK for Android]
+| http://about.fb.com[Facebook]
+| http://github.com/facebook/facebook-android-sdk/blob/master/LICENSE.txt[Facebook Platform License]
+
 | http://firebase.google.com[Firebase SDK]
 | {GoogleCompany}
 | {AndroidLicense}
+
+| http://cloud.google.com/maps-platform[Google Maps Platform]
+| {GoogleCompany}
+| http://cloud.google.com/maps-platform/terms[Google Maps Platform Terms of Service]
 
 | http://developers.google.com/android/guides/overview[Google Play Services]
 | {GoogleCompany}
@@ -91,6 +103,14 @@
 | http://www.threeten.org/threetenbp[ThreeTen Backport]
 | http://www.threeten.org[The ThreeTen project]
 | {BSD3License}
+
+| http://github.com/zxing/zxing[ZXing ("Zebra Crossing")]
+| ZXing authors
+| {ApacheLicense}
+
+| http://github.com/journeyapps/zxing-android-embedded[ZXing Android Embedded]
+| ZXing authors, http://journeyapps.com[Journey Mobile]
+| {ApacheLicense}
 
 |===
 
