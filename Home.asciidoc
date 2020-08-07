@@ -1,16 +1,17 @@
-:BaseUrl: http://github.com/dscoppelletti/spaceship/tree/master/
 == Spaceship
 
 image:http://www.scoppelletti.it/spaceship/images/spaceship.gif[]
 Libraries for building http://developer.android.com[Android] Apps.
 
-* {BaseUrl}spaceship-stdlib[Spaceship Standard Library]
-* {BaseUrl}spaceship-ui[Spaceship for User Interface]
-* {BaseUrl}spaceship-json[Spaceship for JSON]
-* {BaseUrl}spaceship-html[Spaceship for HTML]
-* {BaseUrl}spaceship-preference[Spaceship for Preferences]
-* {BaseUrl}spaceship-security[Spaceship for Security]
-* {BaseUrl}spaceship-http[Spaceship for HTTP]
-* {BaseUrl}spaceship-http-ui[Spaceship for HTTP (UI)]
-* {BaseUrl}spaceship-gms[Spaceship for Google Play Services]
-* {BaseUrl}spaceship-ads[Spaceship for AdMob]
+* http://github.com/dscoppelletti/spaceship[Spaceship]
+* http://github.com/dscoppelletti/spaceship-html[Spaceship for HTML]
+* http://github.com/dscoppelletti/spaceship-security[Spaceship for Security]
+* http://github.com/dscoppelletti/spaceship-http[Spaceship for HTTP]
+* http://github.com/dscoppelletti/spaceship-gms[Spaceship for Google Play Services]
+
+* http://github.com/dscoppelletti/spaceship-stdlib[Spaceship Standard Library]
+
+* http://github.com/dscoppelletti/spaceship-bom[Bill of Material for Spaceship libraries]
+* http://github.com/dscoppelletti/spaceship-gradle[Spaceship Gradle Plugin]
+* http://github.com/dscoppelletti/spaceship-gradle-java[Spaceship Gradle Plugin for Java Libraries]
+* http://github.com/dscoppelletti/spaceship-gradle-android[Spaceship Gradle Plugin for Android Libraries]
