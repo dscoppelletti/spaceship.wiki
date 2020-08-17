@@ -1,7 +1,6 @@
 :icons: font
 :imagesdir: http://www.scoppelletti.it/spaceship/images
 :OssLicenses: http://developers.google.com/android/guides/opensource
-:SpaceshipPreference: http://github.com/dscoppelletti/spaceship/tree/master/spaceship-preference
 
 It is up to every developer to appropriately display the notices to comply with
 the license requirements of open source libraries.
@@ -42,31 +41,3 @@ If you touch a dependency in the list, you get a screen that displays just the
 Web address of the license and you can visit it by the browser; that's it.
 
 image::oss-licenses/detail.png[alt="Detail",width=360,height=740,align="center"]
-
-== Spaceship Library
-
-I have developed my own `CreditsActivity` activity in
-{SpaceshipPreference}[Spaceship Library for Preferences] to display the credits
-of an App reading the data from an XML resource.
-
-image::oss-licenses/credits.png[alt="Spaceship Library",width=360,height=740,align="center"]
-
-The activity displays a list of libraries; for each library it displays the
-friendly name, the owner, and the license, and each of these properties can be
-a link you can visit by the browser.
-
-The list of libraries can not be compiled automatically:
-
-. You could group the dependencies by `groupId`, but there is no element in
-`pom.xml` containing the friendly name of the library as the group:
-.. `name` and `description` may be related to each dependency and neither of the
-elements is mandatory.
-. Any of the elements `organization`, `developers`, and `contributors` may be
-used as the owner of the library but:
-.. they may be related to each dependency;
-.. none of them is mandatory;
-.. a common convention does not exist.
-. All of the dependencies composing a library likely shares the same license,
-but the `licenses` element may contains more than one `license` element.
-. You should be able to choose to which libraries you want to give credit: you
-can pick any library among both direct and transitive dependencies.

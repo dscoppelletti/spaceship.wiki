@@ -1,5 +1,6 @@
 :AndroidCompany: http://source.android.com[The Android Open Source Project]
 :GoogleCompany: http://www.google.com[Google, Inc.]
+:GoogleOSCompany: http://opensource.google[Google Open Source]
 :JetBrainsCompany: http://www.jetbrains.com[JetBrains s.r.o.]
 :OracleCompany: http://www.oracle.com/technetwork[OTN]
 :SquareCompany: http://square.github.io[Square, Inc.]
@@ -37,7 +38,7 @@
 | {ApacheLicense}
 
 | http://explayer.dev[ExoPlayer]
-| http://opensource.google[Google Open Source]
+| {GoogleOSCompany}
 | {ApacheLicense}
 
 | http://developers.facebook.com/docs/android[Facebook SDK for Android]
@@ -48,6 +49,10 @@
 | {GoogleCompany}
 | {AndroidLicense}
 
+| http://bumptech.github.io/glide[Glide]
+| http://github.com/bumptech[Bump Technologies]
+| http://github.com/bumptech/glide/blob/master/LICENSE[BSD, MIT, Apache 2.0]
+
 | http://cloud.google.com/maps-platform[Google Maps Platform]
 | {GoogleCompany}
 | http://cloud.google.com/maps-platform/terms[Google Maps Platform Terms of Service]
@@ -55,10 +60,6 @@
 | http://developers.google.com/android/guides/overview[Google Play Services]
 | {GoogleCompany}
 | {AndroidLicense}
-
-| http://www.oracle.com/technetwork/java/javase[JDK]
-| {OracleCompany}
-| {JavaLicense}
 
 | http://kotlinlang.org[Kotlin]
 | {JetBrainsCompany}
@@ -88,6 +89,10 @@
 | {SquareCompany}
 | {ApacheLicense}
 
+| http://openjdk.java.net[OpenJDK]
+| OpenJDK Community
+| http://openjdk.java.net/legal/gplv2+ce.html[GPLv2 + Classpath Exception]
+
 | http://square.github.io/retrofit[Retrofit 2]
 | {SquareCompany}
 | {ApacheLicense}
@@ -103,6 +108,10 @@
 | http://www.threeten.org/threetenbp[ThreeTen Backport]
 | http://www.threeten.org[The ThreeTen project]
 | {BSD3License}
+
+| http://thymeleaf.org[Thymeleaf]
+| http://thymeleaf.org/team.html[The Thymeleaf Team]
+| {ApacheLicense}
 
 | http://github.com/zxing/zxing[ZXing ("Zebra Crossing")]
 | ZXing authors
@@ -129,6 +138,10 @@
 | http://www.genymobile.com[Genymobile SAS]
 | http://www.genymotion.com/legal/terms-and-conditions[Free for Personal Use]
 
+| http://developers.google.com/android/guides/overview[Google Play Services Plugins]
+| {GoogleOSCompany}
+| {ApacheLicense}
+
 | http://gradle.org[Gradle]
 | http://gradle.com[Gradle, Inc.]
 | {ApacheLicense}
@@ -136,10 +149,6 @@
 | http://github.com/ben-manes/gradle-versions-plugin[Gradle Versions Plugin]
 | http://github.com/ben-manes[Ben Manes]
 | {ApacheLicense}
-
-| http://hamcrest.org/JavaHamcrest[Java Hamcrest]
-| http://hamcrest.org[hamcrest.org]
-| {BSD3License}
 
 | http://www.jetbrains.com/idea[IntelliJ IDEA]
 | {JetBrainsCompany}
@@ -150,7 +159,7 @@
 | http://www.eclipse.org/legal/epl-v10.html[Eclipse Public License, Version 1.0]
 
 | http://projectlombok.org[Project Lombok]
-| https://projectlombok.org/credits[Authors and contributors]
+| http://projectlombok.org/credits[Authors and contributors]
 | {MITLicense}
 
 | http://maven.apache.org[Maven]

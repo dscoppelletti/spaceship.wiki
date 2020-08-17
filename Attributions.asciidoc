@@ -13,6 +13,7 @@ Gradle(TM) is a trademark of Gradle, Inc. +
 Java(R) and other related names and logos are registered trademarks of Oracle
 Corp. and/or its affiliates. +
 Maven(TM) is a trademark of The Apache Software Foundation. +
+OpenJDK is a trademark of Oracle America, Inc.
 QR code is a trademark of Denso Wave, inc. +
 Other names and logos mentioned in this work may be trademarks of their
 respective owners. +

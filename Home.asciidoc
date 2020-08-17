@@ -3,15 +3,22 @@
 image:http://www.scoppelletti.it/spaceship/images/spaceship.gif[]
 Libraries for building http://developer.android.com[Android] Apps.
 
+=== Android libraries
+
 * http://github.com/dscoppelletti/spaceship[Spaceship]
 * http://github.com/dscoppelletti/spaceship-html[Spaceship for HTML]
+* http://github.com/dscoppelletti/spaceship-preference[Spaceship for Preference]
 * http://github.com/dscoppelletti/spaceship-security[Spaceship for Security]
 * http://github.com/dscoppelletti/spaceship-http[Spaceship for HTTP]
 * http://github.com/dscoppelletti/spaceship-gms[Spaceship for Google Play Services]
 
+=== Java libraries
+
 * http://github.com/dscoppelletti/spaceship-stdlib[Spaceship Standard Library]
 
-* http://github.com/dscoppelletti/spaceship-bom[Bill of Material for Spaceship libraries]
+=== Tools
+
+* http://github.com/dscoppelletti/spaceship-bom[Bill of Material for Spaceship projects]
 * http://github.com/dscoppelletti/spaceship-gradle[Spaceship Gradle Plugin]
-* http://github.com/dscoppelletti/spaceship-gradle-java[Spaceship Gradle Plugin for Java Libraries]
-* http://github.com/dscoppelletti/spaceship-gradle-android[Spaceship Gradle Plugin for Android Libraries]
+* http://github.com/dscoppelletti/spaceship-gradle-java[Spaceship Gradle Plugin for Java projects]
+* http://github.com/dscoppelletti/spaceship-gradle-android[Spaceship Gradle Plugin for Android projects]
