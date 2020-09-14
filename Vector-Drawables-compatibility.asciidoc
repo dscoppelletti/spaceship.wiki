@@ -53,10 +53,10 @@ If you would like a custom color, it's a pain!
    http://inkscape.org[Inkscape]:
 +
 ----
-$ inkscape -f ic_name.svg -e drawable-mdpi/ic_name.png -w 24 -h 24 -z
-$ inkscape -f ic_name.svg -e drawable-hdpi/ic_name.png -w 36 -h 36 -z
-$ inkscape -f ic_name.svg -e drawable-xhdpi/ic_name.png -w 48 -h 48 -z
-$ inkscape -f ic_name.svg -e drawable-xxhdpi/ic_name.png -w 72 -h 72 -z
+$ inkscape -o drawable-mdpi/ic_name.png -w 24 -h 24 ic_name.svg
+$ inkscape -o drawable-hdpi/ic_name.png -w 36 -h 36 ic_name.svg
+$ inkscape -o drawable-xhdpi/ic_name.png -w 48 -h 48 ic_name.svg
+$ inkscape -o drawable-xxhdpi/ic_name.png -w 72 -h 72 ic_name.svg
 ----
 
 4. I am confused regarding the need of a particular DPI of the images, however,
