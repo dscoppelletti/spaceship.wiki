@@ -37,7 +37,7 @@
 | http://github.com/google/dagger/blob/master/AUTHORS[The Dagger Authors]
 | {ApacheLicense}
 
-| http://explayer.dev[ExoPlayer]
+| http://exoplayer.dev[ExoPlayer]
 | {GoogleOSCompany}
 | {ApacheLicense}
 
