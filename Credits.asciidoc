@@ -113,6 +113,10 @@
 | http://thymeleaf.org/team.html[The Thymeleaf Team]
 | {ApacheLicense}
 
+| http://github.com/kirich1409/ViewBindingPropertyDelegate[ViewBindingPropertyDelegate]
+| Kirill Rozov
+| {ApacheLicense}
+
 | http://github.com/zxing/zxing[ZXing ("Zebra Crossing")]
 | ZXing authors
 | {ApacheLicense}
