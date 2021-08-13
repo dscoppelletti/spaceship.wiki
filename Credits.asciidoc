@@ -101,14 +101,6 @@
 | http://www.qos.ch[QOS.ch]
 | {MITLicense}
 
-| http://github.com/JakeWharton/ThreeTenABP[ThreeTen Android Backport]
-| http://jakewharton.com[Jake Wharton]
-| {ApacheLicense}
-
-| http://www.threeten.org/threetenbp[ThreeTen Backport]
-| http://www.threeten.org[The ThreeTen project]
-| {BSD3License}
-
 | http://thymeleaf.org[Thymeleaf]
 | http://thymeleaf.org/team.html[The Thymeleaf Team]
 | {ApacheLicense}

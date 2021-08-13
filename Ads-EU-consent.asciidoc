@@ -1,4 +1,3 @@
-:AAC: http://developer.android.com/topic/libraries/architecture
 :AdMob: http://www.google.com/admob
 :AdMobEUConsent: http://developers.google.com/admob/android/eu-consent
 :ConsentSDK: http://github.com/googleads/googleads-consent-sdk-android
@@ -7,8 +6,9 @@
 :moshi: http://github.com/square/moshi
 :retrofit: http://square.github.io/retrofit
 :SharedPreferences: http://developer.android.com/training/data-storage/shared-preferences
-:SpaceshipAds: http://github.com/dscoppelletti/spaceship/tree/master/spaceship-ads
-:SpaceshipHtml: http://github.com/dscoppelletti/spaceship/tree/master/spaceship-html
+:SpaceshipAds: http://github.com/dscoppelletti/spaceship-ads
+:SpaceshipHtml: http://github.com/dscoppelletti/spaceship-html
+:ViewModel: http://developer.android.com/topic/libraries/architecture/viewmodel
 
 Apps that make use of {AdMob}[AdMob] must comply the {EUUserConsentPolicy}[EU
 User Consent Policy]. +
@@ -23,12 +23,12 @@ AdMob] because of some flaws I have found in Google Mobile Ads Consent SDK.
 
 === Singleton object
 
-Consent SDK uses a singleton object `ConsentInformation` hence it will stay in
-memory during the whole execution of the App.
+Consent SDK uses a singleton object `ConsentInformation` so that it will stay
+in memory during the whole execution of the App.
 
 Spaceship for AdMob uses an activity with a `ViewModel` object from
-{AAC}[Android Architecture Components] hence all the data will be removed from
-memory after the consent process. +
+{ViewModel}[Android Jetpack] so that all the data will be removed from memory
+after the consent process. +
 Actually Spaceship for AdMob uses a singleton object `ConsentStatusObservable`,
 but it is only a `LiveData` object that contains the user's choice as a value
 from the enumeration `ConsentStatus`.
@@ -66,7 +66,7 @@ one file!), so the customization can be clumsy.
 
 Spaceship for AdMob uses an activity (with a fragment for each step of the
 consent process) and the text is contained in a usual resources file
-`strings.xml` hence you can easily localize the text (Italian localization is
+`strings.xml` so that you can easily localize the text (Italian localization is
 already provided). +
 Moreover you can style the text as HTML thank to the use of
 {SpaceshipHtml}[Spaceship for HTML].
