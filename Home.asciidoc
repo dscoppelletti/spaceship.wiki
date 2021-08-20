@@ -1,6 +1,6 @@
 == Spaceship
 
-image:http://www.scoppelletti.it/spaceship/images/spaceship.gif[]
+image:http://www.scoppelletti.it/spaceship/images/spaceship-logo/spaceship.gif[]
 Libraries for building http://developer.android.com[Android] Apps.
 
 === Android libraries

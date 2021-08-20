@@ -1,5 +1,5 @@
 :icons: font
-:imagesdir: http://www.scoppelletti.it/spaceship/images
+:imagesdir: http://www.scoppelletti.it/spaceship-preference/images
 :OssLicenses: http://developers.google.com/android/guides/opensource
 
 It is up to every developer to appropriately display the notices to comply with
