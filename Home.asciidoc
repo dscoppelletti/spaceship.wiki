@@ -19,6 +19,5 @@ Libraries for building http://developer.android.com[Android] Apps.
 === Tools
 
 * http://github.com/dscoppelletti/spaceship-bom[Bill of Material for Spaceship projects]
-* http://github.com/dscoppelletti/spaceship-gradle[Spaceship Gradle Plugin]
-* http://github.com/dscoppelletti/spaceship-gradle-java[Spaceship Gradle Plugin for Java projects]
-* http://github.com/dscoppelletti/spaceship-gradle-android[Spaceship Gradle Plugin for Android projects]
+* http://github.com/dscoppelletti/spaceship-gradle[Spaceship Gradle Plugins]
+* http://github.com/dscoppelletti/spaceship-gradle-android[Spaceship Gradle Plugins for Android projects]

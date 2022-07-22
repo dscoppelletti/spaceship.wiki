@@ -49,6 +49,10 @@
 | {GoogleCompany}
 | {AndroidLicense}
 
+| http://freemarker.apache.org[FreeMarker]
+| http://www.apache.org[Apache Software Foundation]
+| {ApacheLicense}
+
 | http://bumptech.github.io/glide[Glide]
 | http://github.com/bumptech[Bump Technologies]
 | http://github.com/bumptech/glide/blob/master/LICENSE[BSD, MIT, Apache 2.0]
@@ -101,10 +105,6 @@
 | http://www.qos.ch[QOS.ch]
 | {MITLicense}
 
-| http://thymeleaf.org[Thymeleaf]
-| http://thymeleaf.org/team.html[The Thymeleaf Team]
-| {ApacheLicense}
-
 | http://github.com/kirich1409/ViewBindingPropertyDelegate[ViewBindingPropertyDelegate]
 | Kirill Rozov
 | {ApacheLicense}
@@ -153,10 +153,6 @@
 | http://junit.org[JUnit]
 | http://github.com/junit-team[The JUnit Team]
 | http://www.eclipse.org/legal/epl-v10.html[Eclipse Public License, Version 1.0]
-
-| http://projectlombok.org[Project Lombok]
-| http://projectlombok.org/credits[Authors and contributors]
-| {MITLicense}
 
 | http://maven.apache.org[Maven]
 | http://maven.apache.org/team.html[The Maven Team]

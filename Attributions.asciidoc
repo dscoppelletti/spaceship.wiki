@@ -5,6 +5,7 @@ Foundation. +
 Apache Commons(TM) and the Apache Commons project logos are trademarks of The
 Apache Software Foundation. +
 Apache Commons Lang(TM) is a trademark of The Apache Software Foundation. +
+Apache FreeMarker(TM) is a trademark of The Apache Software Foundation. +
 Facebook is a trademark of Facebook. +
 Firebase(TM) is a trademark of Google, Inc. +
 Genymotion is a trademark of Genymobile SAS +
