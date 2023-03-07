@@ -25,10 +25,6 @@
 | {AndroidCompany}
 | {AndroidLicense}
 
-| http://www.bouncycastle.org/java.html[Bouncy Castle Crypto APIs]
-| http://www.bouncycastle.org[The Legion of the Bouncy Castle Inc.]
-| http://www.bouncycastle.org/licence.html[Bouncy Castle License]
-
 | http://commons.apache.org/proper/commons-lang[Commons Lang]
 | http://commons.apache.org/proper/commons-lang/team.html[Commons Lang Team]
 | {ApacheLicense}
@@ -37,14 +33,6 @@
 | http://github.com/google/dagger/blob/master/AUTHORS[The Dagger Authors]
 | {ApacheLicense}
 
-| http://exoplayer.dev[ExoPlayer]
-| {GoogleOSCompany}
-| {ApacheLicense}
-
-| http://developers.facebook.com/docs/android[Facebook SDK for Android]
-| http://about.fb.com[Facebook]
-| http://github.com/facebook/facebook-android-sdk/blob/master/LICENSE.txt[Facebook Platform License]
-
 | http://firebase.google.com[Firebase SDK]
 | {GoogleCompany}
 | {AndroidLicense}
@@ -52,14 +40,6 @@
 | http://freemarker.apache.org[FreeMarker]
 | http://www.apache.org[Apache Software Foundation]
 | {ApacheLicense}
-
-| http://bumptech.github.io/glide[Glide]
-| http://github.com/bumptech[Bump Technologies]
-| http://github.com/bumptech/glide/blob/master/LICENSE[BSD, MIT, Apache 2.0]
-
-| http://cloud.google.com/maps-platform[Google Maps Platform]
-| {GoogleCompany}
-| http://cloud.google.com/maps-platform/terms[Google Maps Platform Terms of Service]
 
 | http://developers.google.com/android/guides/overview[Google Play Services]
 | {GoogleCompany}
@@ -97,24 +77,12 @@
 | OpenJDK Community
 | http://openjdk.java.net/legal/gplv2+ce.html[GPLv2 + Classpath Exception]
 
-| http://square.github.io/retrofit[Retrofit 2]
-| {SquareCompany}
-| {ApacheLicense}
-
 | http://www.slf4j.org[SLF4J]
 | http://www.qos.ch[QOS.ch]
 | {MITLicense}
 
 | http://github.com/kirich1409/ViewBindingPropertyDelegate[ViewBindingPropertyDelegate]
 | Kirill Rozov
-| {ApacheLicense}
-
-| http://github.com/zxing/zxing[ZXing ("Zebra Crossing")]
-| ZXing authors
-| {ApacheLicense}
-
-| http://github.com/journeyapps/zxing-android-embedded[ZXing Android Embedded]
-| ZXing authors, http://journeyapps.com[Journey Mobile]
 | {ApacheLicense}
 
 |===
@@ -153,6 +121,10 @@
 | http://junit.org[JUnit]
 | http://github.com/junit-team[The JUnit Team]
 | http://www.eclipse.org/legal/epl-v10.html[Eclipse Public License, Version 1.0]
+
+| http://kotest.io[Kotest]
+| Kotest Team
+| {ApacheLicense}
 
 | http://maven.apache.org[Maven]
 | http://maven.apache.org/team.html[The Maven Team]
